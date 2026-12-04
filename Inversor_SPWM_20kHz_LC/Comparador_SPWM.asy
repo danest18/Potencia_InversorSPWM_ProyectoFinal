@@ -1,0 +1,27 @@
+Version 4
+SymbolType CELL
+LINE Normal -64 -80 -64 80
+LINE Normal -64 -80 96 0
+LINE Normal -64 80 96 0
+LINE Normal -96 -32 -64 -32
+LINE Normal -96 32 -64 32
+LINE Normal 0 48 0 96
+TEXT -56 -44 Left 2 +
+TEXT -56 20 Left 2 -
+WINDOW 0 0 -96 Bottom 2
+WINDOW 3 0 128 Top 2
+SYMATTR Prefix X
+SYMATTR Value CMP_SPWM_IDEAL
+SYMATTR ModelFile Comparador_SPWM.lib
+PIN -96 -32 LEFT 0
+PINATTR PinName INP
+PINATTR SpiceOrder 1
+PIN -96 32 LEFT 0
+PINATTR PinName INM
+PINATTR SpiceOrder 2
+PIN 96 0 RIGHT 0
+PINATTR PinName OUT
+PINATTR SpiceOrder 3
+PIN 0 96 BOTTOM 0
+PINATTR PinName GND
+PINATTR SpiceOrder 4

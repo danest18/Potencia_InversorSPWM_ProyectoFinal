@@ -1,0 +1,6 @@
+* Comparator for functional SPWM simulation; not a physical IC model.
+.subckt CMP_SPWM_IDEAL INP INM OUT GND
+BCMP INT GND V=if(V(INP,INM)>0,5,0) tripdv=2.5 tripdt=5n
+ROUT INT OUT 10
+COUT OUT GND 500p
+.ends CMP_SPWM_IDEAL

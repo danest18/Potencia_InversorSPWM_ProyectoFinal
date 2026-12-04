@@ -1,0 +1,46 @@
+LTspice 26.0.2 for Windows
+Circuit: C:\Users\danie\OneDrive - Universidad de Antioquia\2026-2\POTENCIA\PROYECTO FINAL\Inversor_SPWM_20kHz_LC\Inversor_SPWM_20kHz_LC\Inversor_SPWM_20kHz_LC.net
+Start Time: Thu Dec  3 23:39:43 2026
+Options:method=gear reltol=0.003 plotwinsize=0
+solver = Normal
+Maximum thread count: 8
+tnom = 27
+temp = 27
+method = Gear
+reltol = 0.003
+Instance "u1_a:x_m13:m1": Length shorter than recommended for a level 1 MOSFET.
+Instance "u1_a:x_m15:m1": Length shorter than recommended for a level 1 MOSFET.
+Instance "u1_a:x_m12:m1": Length shorter than recommended for a level 1 MOSFET.
+Instance "u1_a:x_m14:m1": Length shorter than recommended for a level 1 MOSFET.
+Instance "u1_b:x_m15:m1": Length shorter than recommended for a level 1 MOSFET.
+Instance "u1_b:x_m12:m1": Length shorter than recommended for a level 1 MOSFET.
+Instance "u1_b:x_m13:m1": Length shorter than recommended for a level 1 MOSFET.
+Instance "u1_b:x_m14:m1": Length shorter than recommended for a level 1 MOSFET.
+Per .tran options, skipping operating point for transient analysis.
+Total elapsed time: 170.118 seconds.
+
+Files loaded:
+C:\Users\danie\OneDrive - Universidad de Antioquia\2026-2\POTENCIA\PROYECTO FINAL\Inversor_SPWM_20kHz_LC\Inversor_SPWM_20kHz_LC\Inversor_SPWM_20kHz_LC.net
+C:\Users\danie\AppData\Local\LTspice\lib\cmp\standard.dio
+C:\Users\danie\AppData\Local\LTspice\lib\cmp\standard.mos
+C:\Users\danie\OneDrive - Universidad de Antioquia\2026-2\POTENCIA\PROYECTO FINAL\Inversor_SPWM_20kHz_LC\Inversor_SPWM_20kHz_LC\Comparador_SPWM.lib
+C:\Users\danie\OneDrive - Universidad de Antioquia\2026-2\POTENCIA\PROYECTO FINAL\Inversor_SPWM_20kHz_LC\Inversor_SPWM_20kHz_LC\UCC21520_TRANS.lib
+
+Fourier components of V(OUTP,OUTN)
+N-Period=1
+DC component:0.00858736
+
+Harmonic	Frequency	 Fourier 	Normalized	 Phase  	Normalized
+ Number 	  [Hz]   	Component	 Component	[degree]	Phase [deg]
+    1   	 6.000e+01	 5.940e+01	 1.000e+00	   91.30°	    0.00°
+    2   	 1.200e+02	 2.822e-03	 4.750e-05	 -172.56°	 -263.86°
+    3   	 1.800e+02	 1.166e-01	 1.963e-03	  -95.42°	 -186.72°
+    4   	 2.400e+02	 2.572e-03	 4.331e-05	    6.25°	  -85.05°
+    5   	 3.000e+02	 3.282e-02	 5.525e-04	 -105.27°	 -196.57°
+    6   	 3.600e+02	 1.904e-03	 3.206e-05	 -171.75°	 -263.06°
+    7   	 4.200e+02	 3.546e-02	 5.969e-04	  -94.44°	 -185.74°
+    8   	 4.800e+02	 2.302e-03	 3.875e-05	   19.57°	  -71.73°
+    9   	 5.400e+02	 5.951e-03	 1.002e-04	  166.58°	   75.28°
+Partial Harmonic Distortion: 0.212831%
+Total Harmonic Distortion:   0.453019%
+

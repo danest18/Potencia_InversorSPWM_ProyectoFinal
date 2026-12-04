@@ -1,0 +1,50 @@
+LTspice 26.0.2 for Windows
+Circuit: C:\Users\danie\OneDrive - Universidad de Antioquia\2026-2\POTENCIA\PROYECTO FINAL\InversorPWM\puente_h_spwm.net
+Start Time: Thu Dec  3 23:37:23 2026
+Options:method=gear reltol=0.01 vntol=1m abstol=1u
+solver = Normal
+Maximum thread count: 8
+tnom = 27
+temp = 27
+method = Gear
+abstol = 1e-06
+reltol = 0.01
+volttol = 0.001
+Per .tran options, skipping operating point for transient analysis.
+Total elapsed time: 6.474 seconds.
+
+Files loaded:
+C:\Users\danie\OneDrive - Universidad de Antioquia\2026-2\POTENCIA\PROYECTO FINAL\InversorPWM\puente_h_spwm.net
+C:\Users\danie\AppData\Local\LTspice\lib\cmp\standard.dio
+C:\Users\danie\OneDrive - Universidad de Antioquia\2026-2\POTENCIA\PROYECTO FINAL\InversorPWM\MOSFET_SPWM.lib
+C:\Users\danie\OneDrive - Universidad de Antioquia\2026-2\POTENCIA\PROYECTO FINAL\InversorPWM\UCC21520_SPWM.lib
+
+Fourier components of I(R2)
+N-Period=3
+DC component:0.000225113
+
+Harmonic	Frequency	 Fourier 	Normalized	 Phase  	Normalized
+ Number 	  [Hz]   	Component	 Component	[degree]	Phase [deg]
+    1   	 6.000e+01	 2.933e+00	 1.000e+00	  -81.52°	    0.00°
+    2   	 1.200e+02	 2.345e-05	 7.997e-06	  128.59°	  210.11°
+    3   	 1.800e+02	 1.946e-02	 6.635e-03	  129.36°	  210.88°
+    4   	 2.400e+02	 6.713e-05	 2.289e-05	  156.04°	  237.56°
+    5   	 3.000e+02	 3.693e-03	 1.259e-03	 -131.81°	  -50.29°
+    6   	 3.600e+02	 1.309e-04	 4.465e-05	 -138.37°	  -56.85°
+    7   	 4.200e+02	 6.598e-03	 2.250e-03	  165.21°	  246.73°
+    8   	 4.800e+02	 1.856e-04	 6.328e-05	  -33.16°	   48.36°
+    9   	 5.400e+02	 2.381e-03	 8.120e-04	  -86.76°	   -5.24°
+   10   	 6.000e+02	 1.485e-04	 5.064e-05	  -30.58°	   50.93°
+   11   	 6.600e+02	 2.152e-03	 7.337e-04	 -156.25°	  -74.73°
+   12   	 7.200e+02	 1.460e-04	 4.979e-05	   66.70°	  148.22°
+   13   	 7.800e+02	 1.126e-03	 3.839e-04	  -72.94°	    8.58°
+   14   	 8.400e+02	 3.318e-05	 1.132e-05	  146.41°	  227.93°
+   15   	 9.000e+02	 7.153e-04	 2.439e-04	  -97.89°	  -16.37°
+   16   	 9.600e+02	 1.273e-04	 4.340e-05	   68.96°	  150.48°
+   17   	 1.020e+03	 3.706e-04	 1.264e-04	  -56.56°	   24.96°
+   18   	 1.080e+03	 4.157e-05	 1.418e-05	  156.51°	  238.03°
+   19   	 1.140e+03	 4.019e-04	 1.371e-04	  -23.08°	   58.44°
+   20   	 1.200e+03	 1.898e-05	 6.471e-06	   54.83°	  136.35°
+Partial Harmonic Distortion: 0.721924%
+Total Harmonic Distortion:   0.987924%
+
